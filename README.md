@@ -69,7 +69,7 @@ key 只写在你自己用户目录下的配置里，不要放进项目仓库。
     …（共 14 篇）
   ],
   "next_cursor": "c1.q90ijTTJvAY9FZ0RgQfNDQ",
-  "cost_usd": 0.02,
+  "cost_usd": 0.045,
   "fetched_at": "2026-11-23T10:03:02.851Z",
   "source": "Xiaohongshu via okdata"
 }
@@ -81,12 +81,12 @@ key 只写在你自己用户目录下的配置里，不要放进项目仓库。
 
 | 工具 | 作用 | 价格 |
 |---|---|---|
-| `search_notes` | 按关键词搜笔记，可按综合、最新、最热，可只看视频或图文；一页约 20 条 | $0.02 / 次 |
-| `get_note` | 一篇笔记的全文、全部图片、话题和互动数；支持链接、App 分享文字、xhslink 短链 | $0.02 / 次 |
-| `note_comments` | 笔记下的评论，带点赞、回复数、IP 属地；一页约 10 条 | $0.02 / 次 |
-| `get_user` | 博主的粉丝、获赞与收藏、笔记数和简介 | $0.02 / 次 |
-| `user_notes` | 博主最近发的笔记，从新到旧 | $0.02 / 次 |
-| `hot_topics` | 小红书当前推荐给创作者的热点话题 | $0.02 / 次 |
+| `search_notes` | 按关键词搜笔记，可按综合、最新、最热，可只看视频或图文；一页约 20 条 | $0.045 / 次 |
+| `get_note` | 一篇笔记的全文、全部图片、话题和互动数；支持链接、App 分享文字、xhslink 短链 | $0.045 / 次 |
+| `note_comments` | 笔记下的评论，带点赞、回复数、IP 属地；一页约 10 条 | $0.045 / 次 |
+| `get_user` | 博主的粉丝、获赞与收藏、笔记数和简介 | $0.022 / 次 |
+| `user_notes` | 博主最近发的笔记，从新到旧 | $0.035 / 次 |
+| `hot_topics` | 小红书当前推荐给创作者的热点话题 | $0.035 / 次 |
 
 每个结果都带 `cost_usd`（这次花了多少）和抓取时间，AI 可以据此告诉你花了多少钱、数据是什么时候的。
 返回的是精简字段，省 token。
@@ -118,7 +118,7 @@ okdata 有远程 MCP：`https://api.okdata.online/mcp`（Streamable HTTP，请�
 
 A Xiaohongshu (RedNote) MCP server that needs no login: no account, no cookies, no browser. Six read-only tools
 let Claude Code, Codex, Cursor and other MCP clients search notes, read full text and comments, look up creators
-and see hot topics, at $0.02 a call (an empty or failed answer from the platform is charged too). One Python 3.9+ file, standard library only, stdio
+and see hot topics, at $0.022 to $0.045 a call (an empty or failed answer from the platform is charged too). One Python 3.9+ file, standard library only, stdio
 transport. Needs an okdata key in `OKDATA_API_KEY`: [sign up](https://okdata.online/signup/?src=gh-xiaohongshu-search-mcp).
 
 ```bash
