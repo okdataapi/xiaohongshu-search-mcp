@@ -1,5 +1,7 @@
 # xiaohongshu-search-mcp：免登录的小红书搜索 MCP
 
+[![okdataapi/xiaohongshu-search-mcp MCP server](https://glama.ai/mcp/servers/okdataapi/xiaohongshu-search-mcp/badges/score.svg)](https://glama.ai/mcp/servers/okdataapi/xiaohongshu-search-mcp)
+
 让 Claude Code、Codex、Cursor、Claude Desktop 这类 AI 工具直接**搜小红书笔记、读全文和评论、查博主、看热点**。
 **不用登录小红书，不用 Cookie，不开浏览器**，你自己的小红书账号完全不参与，也就不存在被风控的问题。
 
